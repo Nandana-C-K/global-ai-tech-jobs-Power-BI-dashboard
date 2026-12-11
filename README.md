@@ -19,48 +19,16 @@ This project turns a global AI and tech salaries dataset into a three-page repor
 - **Power BI Desktop**: data modeling, DAX measures, report design
 - **Power Query**: [describe any cleaning you did, e.g. fixed data types, removed duplicates]
 
-## 📊 Report Pages
+## 🖼 Dashboard Screenshots
 
-The report has three main pages (Report 1 to 3), plus a supporting KPI summary page.
+### Report 1: Global AI & Technology Jobs Overview
+![Report 1](screenshots/report-1-overview.png)
 
-### Supporting Page: KPI Summary
-A summary page of headline KPI cards, including:
-- Total employees, total countries, total job categories
-- Average base salary, average bonus, average variable compensation, average stock grant
-- Average and highest total compensation
-- Remote employees and remote %
-- AI-first, significant-AI-adoption and experimenting employees
-- Average job satisfaction and average years at company
+### Report 2: Compensation Analysis
+![Report 2](screenshots/report-2-compensation.png)
 
-### Page 2: Global AI & Technology Jobs Overview
-- Country slicer for filtering the whole page
-- Cards for total employees, average base salary, average total compensation and average job satisfaction
-- Bar chart: average total compensation by continent
-- Donut chart: employees by AI adoption level, continent and job category
-- Treemap: average base salary by job title
-- Column chart: total employees by job category
-
-### Page 3: Compensation Analysis
-- Industry slicer
-- Cards for average total compensation, bonus, variable compensation and stock grant
-- Bar chart: average total compensation by continent and job category
-- Line chart: average total compensation by experience level
-- Column chart: average bonus by continent and job category
-- Donut chart: average stock grant by continent and job category
-
-### Page 4: Workforce & Demographics
-- Company size slicer
-- Cards for total employees, remote %, average job satisfaction and average years at company
-- Pie chart: employees by work setting (remote, hybrid, on-site)
-- Donut chart: employees by gender
-- Column and bar charts: employees and job satisfaction by experience level, continent and job category
-- Table: employees by experience level
-
-### Navigation & Interactivity
-- Page navigator and action buttons to move between pages
-- Slicers for country, industry and company size
-- Bookmarks, including an "Original View" to reset filters
-- Custom background images on each page
+### Report 3: Workforce & Demographics
+![Report 3](screenshots/report-3-workforce.png)
 
 ## 🧮 DAX Measures
 The report uses custom measures such as:
@@ -79,14 +47,6 @@ The report uses custom measures such as:
 - [e.g. Compensation rises by ___% from entry level to senior]
 - [e.g. ___% of employees work remotely]
 - [e.g. Job satisfaction is highest in ___ and lowest in ___]
-
-## 🖼 Screenshots
-Add one screenshot per page in a `screenshots/` folder.
-
-![KPI Summary](screenshots/page-1-kpi-summary.png)
-![Global Overview](screenshots/page-2-global-overview.png)
-![Compensation Analysis](screenshots/page-3-compensation-analysis.png)
-![Workforce & Demographics](screenshots/page-4-workforce-demographics.png)
 
 ## 📁 Repository Structure
 ```
